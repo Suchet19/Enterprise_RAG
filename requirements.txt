@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pgvector
+python-dotenv
+python-jose
+passlib[bcrypt]
+setence-transformers
+openai
+pandas
+pymupdf
+rank-bm25
+python-multipart
